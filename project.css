@@ -1,0 +1,58 @@
+
+marquee{
+    background-color:rgb(57, 48, 48);
+    text-shadow: 10px;
+    color:whitesmoke;
+   
+    padding: 15px;
+
+}
+body {
+  margin: 0;
+  padding: 0;
+                
+ 
+  background-size: cover;       
+  background-position: center;  
+  background-repeat: no-repeat; 
+}
+h1{
+    align-items: center;
+    text-align: center;
+    color:black;
+   
+}
+section{
+    
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-around;
+    
+    margin-left: 20px;
+    
+    
+   
+}
+.chennai-footer{
+    margin-left: 10px;
+    color:black;
+    text-align: center;
+    align-items: center;
+    
+}
+h2{
+    color:black;
+    text-decoration:underline ;
+}
+h4{
+    text-decoration: underline;
+    background-color: darkgrey;
+    margin-left: 5px;
+    
+}
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 200;
+}
+
+

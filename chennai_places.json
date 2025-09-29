@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Marina Beach",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "Mahabalipuram",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Mahabalipuram,+Tamil+Nadu,+India"
+  },
+  {
+    "name": "guindy national park",
+    "type": "Beach",
+    "address": "Guindy, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "KapaleeshwararTemple",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "VGP",
+    "type": "Beach",
+    "address": "ECR Road, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "ECR",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "PORT",
+    "type": "Beach",
+    "address": "Marina Beach, Chennai",
+    "map": "https://www.google.com/maps/place/Marina+Beach,+Chennai/"
+  },
+  {
+    "name": "QUEENSLAND",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  }
+  ,
+  {
+    "name": "MGMDISNEYWORLD",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  },
+  {
+    "name": "KANCHIPURAM",
+    "type": "Temple",
+    "address": "Mylapore, Chennai",
+    "map": "https://www.google.com/maps/place/Kapaleeshwarar+Temple/"
+  }
+]
